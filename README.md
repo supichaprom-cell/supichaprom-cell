@@ -1,5 +1,9 @@
 ## Hi there 👋
 
+Supicha 
+Sauce
+Thomyumkung 
+
 <!--
 **supichaprom-cell/supichaprom-cell** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
